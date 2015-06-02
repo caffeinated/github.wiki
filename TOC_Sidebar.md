@@ -6,3 +6,4 @@
 ##### API References
 - [Repositories](Repositories)
  - [Contents](Repository-Contents)
+ - [Releases](Repository-Releases)
